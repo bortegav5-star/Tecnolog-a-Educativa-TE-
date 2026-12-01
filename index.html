@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infografía académica | Tecnología Educativa</title>
+<style>
+:root{--navy:#122747;--ink:#20334c;--muted:#52647b;--paper:#f6f8fc;--line:#d9e2ef;--blue:#2878c8;--teal:#0b9b91;--violet:#7752b8;--amber:#d88b19;--green:#42956a}
+*{box-sizing:border-box}
+body{margin:0;background:#e8edf5;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.poster{width:min(100%,900px);min-height:1350px;margin:24px auto;background:var(--paper);padding:34px;box-shadow:0 18px 55px #1c355522;position:relative;overflow:hidden}
+.poster:before{content:"";position:absolute;inset:0 0 auto;height:12px;background:linear-gradient(90deg,var(--blue),var(--teal),var(--violet),var(--amber))}
+header{background:linear-gradient(120deg,#102746,#1d4974);color:#fff;border-radius:22px;padding:25px 28px;margin-bottom:17px;position:relative}
+.kicker{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:#b9d9fa;font-weight:800}
+h1{font-size:38px;line-height:1.02;margin:7px 0 8px;letter-spacing:-1.2px}
+header p{margin:0;color:#e0edfa;font-size:15px;max-width:680px;line-height:1.45}
+.header-tag{position:absolute;right:24px;top:22px;border:1px solid #ffffff55;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:800;color:#dcecff}
+.section{margin:15px 0}
+.section-title{display:flex;align-items:center;gap:10px;margin:0 0 9px;color:var(--navy);font-size:17px;font-weight:900;letter-spacing:-.25px}
+.num{width:27px;height:27px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:13px 14px;box-shadow:0 3px 12px #233e5c08}
+.card h3{font-size:14px;margin:0 0 6px;color:var(--navy)}
+.card p,.card li{font-size:11.6px;line-height:1.42;margin:4px 0}
+.card ul{margin:5px 0 0;padding-left:16px}
+.label{display:inline-block;border-radius:999px;padding:4px 8px;font-size:9.5px;font-weight:900;letter-spacing:.45px;text-transform:uppercase;margin-bottom:7px}
+.blue{background:#e7f1ff;color:#1c66b0}.teal{background:#e2f6f2;color:#087b74}.violet{background:#f0eaff;color:#6842a8}.amber{background:#fff2d9;color:#9a6108}.green{background:#e7f5eb;color:#2c784f}
+.callout{border-left:4px solid var(--blue);padding:8px 11px;background:#edf5ff;border-radius:0 10px 10px 0;font-size:11px;line-height:1.4;margin-top:8px}
+.timeline{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;position:relative;padding-top:5px}
+.timeline:before{content:"";height:3px;background:linear-gradient(90deg,#2878c8,#0b9b91,#7752b8,#d88b19);position:absolute;left:3%;right:3%;top:19px;border-radius:4px}
+.time{position:relative;padding-top:29px;text-align:center}
+.time:before{content:"";position:absolute;top:12px;left:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--blue);z-index:1}
+.time:nth-child(2):before{border-color:#438bcf}.time:nth-child(3):before{border-color:#0b9b91}.time:nth-child(4):before{border-color:#42956a}.time:nth-child(5):before{border-color:#d88b19}.time:nth-child(6):before{border-color:#7752b8}.time:nth-child(7):before{border-color:#122747}
+.time b{font-size:10px;display:block;color:var(--navy);line-height:1.2;min-height:25px}
+.time span{display:block;font-size:9.5px;line-height:1.25;color:var(--muted);margin-top:4px}
+.table-wrap{overflow:hidden;border:1px solid var(--line);border-radius:13px;background:white}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{background:#18375c;color:#fff;text-align:left;font-size:11px;padding:9px 10px}
+td{padding:8px 10px;border-top:1px solid #e5ebf3;vertical-align:top;font-size:10.7px;line-height:1.34}
+td:first-child{font-weight:800;color:var(--navy);width:18%}
+th:nth-child(2){background:#286bb0}th:nth-child(3){background:#0c8e83}th:nth-child(4){background:#7049ad}
+.webnote{font-size:9.7px;color:var(--muted);margin:6px 2px 0;line-height:1.35}
+.tech{border-top:4px solid var(--blue)}
+.tech:nth-child(2){border-top-color:var(--teal)}.tech:nth-child(3){border-top-color:var(--violet)}
+.tech .symbol{font-size:23px;float:right}
+.tech h3{font-size:13px}
+.tech p{font-size:10.7px}
+.tech strong{color:var(--navy)}
+.bottom{display:grid;grid-template-columns:1fr 1.25fr;gap:10px}
+.conclusion{background:#142e50;color:#fff;border-radius:14px;padding:15px}
+.conclusion h3{margin:0 0 7px;font-size:15px}.conclusion p{font-size:11px;line-height:1.45;margin:0;color:#e4eef9}
+.refs{background:white;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.refs h3{margin:0 0 7px;font-size:13px;color:var(--navy)}
+.refs ol{margin:0;padding-left:17px}
+.refs li{font-size:9px;line-height:1.32;margin:0 0 5px;overflow-wrap:anywhere}
+.refs a{color:#245f9d;text-decoration:none}
+.refs a:hover{text-decoration:underline}
+footer{display:flex;justify-content:space-between;gap:12px;margin-top:11px;padding-top:8px;border-top:1px solid var(--line);font-size:9px;color:#62738a}
+@media(max-width:650px){
+.poster{padding:18px;margin:0;min-height:0}
+h1{font-size:30px}.header-tag{position:static;display:inline-block;margin-top:10px}
+.grid3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}
+.timeline{grid-template-columns:repeat(4,1fr);row-gap:12px}.timeline:before{display:none}
+.time{padding-top:17px}.time:before{top:0}
+.bottom{grid-template-columns:1fr}
+.table-wrap{overflow-x:auto}table{min-width:620px}
+}
+@media print{
+@page{size:300mm 450mm;margin:0}
+body{background:#fff}.poster{width:300mm;height:450mm;min-height:450mm;margin:0;padding:10mm;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<main class="poster">
+<header>
+ <div class="kicker">Mapa conceptual · Educación y transformación digital</div>
+ <h1>Tecnología Educativa <span style="color:#8bd8df">(TE)</span></h1>
+ <p>De los medios didácticos a los ecosistemas inteligentes: fundamentos, evolución, prácticas y responsabilidad.</p>
+ <span class="header-tag">ACTUALIZACIÓN BIBLIOGRÁFICA · 2020–2026</span>
+</header>
+
+<section class="section">
+ <h2 class="section-title"><span class="num">1</span> ¿Qué entendemos por Tecnología Educativa?</h2>
+ <div class="grid2">
+  <article class="card">
+   <span class="label blue">Mirada clásica · instrumental</span>
+   <h3>Medios, técnicas y diseño instruccional</h3>
+   <p>La TE se entiende como selección y uso sistemático de medios, recursos y procedimientos para comunicar contenidos, organizar la enseñanza y facilitar objetivos de aprendizaje.</p>
+   <p><b>Fundamento epistemológico:</b> tradición técnico-racional y empírico-analítica; en algunas aplicaciones, conductismo, medición y control de resultados.</p>
+   <p><b>Función pedagógica:</b> presentar información, secuenciar ejercicios, practicar y evaluar objetivos definidos.</p>
+   <p><b>Ejemplo:</b> libro de texto, proyector, audiovisual y práctica programada.</p>
+  </article>
+  <article class="card">
+   <span class="label teal">Mirada contemporánea · sistémica y ética</span>
+   <h3>Campo de estudio, diseño y práctica</h3>
+   <p>AECT define la TE como el estudio y aplicación ética de teoría, investigación y prácticas para ampliar el conocimiento, mejorar el aprendizaje y empoderar a quienes aprenden mediante el diseño, gestión, implementación y evaluación de experiencias y entornos (Heggart et al., 2025).</p>
+   <p><b>Fundamento epistemológico:</b> plural y contextual; integra investigación, constructivismo, perspectivas socioculturales, pensamiento crítico y análisis ético.</p>
+   <p><b>Función pedagógica:</b> diseñar experiencias activas, accesibles, colaborativas y evaluables; la tecnología media, no sustituye, la relación pedagógica.</p>
+   <p><b>Ejemplo:</b> aula híbrida con proyectos colaborativos, accesibilidad y retroalimentación.</p>
+  </article>
+ </div>
+ <div class="callout"><b>Contraste central:</b> pasar de preguntar «¿qué dispositivo usar?» a «¿qué aprendizaje se busca, para quién, con qué evidencia y bajo qué condiciones éticas?». Las perspectivas no son etapas excluyentes: los medios siguen siendo útiles cuando responden a un propósito pedagógico.</div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><span class="num">2</span> Línea histórica: de la imprenta a la Web 3.0</h2>
+ <div class="card">
+  <div class="timeline">
+   <div class="time"><b>Siglo XV</b><span>Imprenta de tipos móviles<br>Difusión de libros</span></div>
+   <div class="time"><b>Siglos XIX–XX</b><span>Correo educativo y medios audiovisuales</span></div>
+   <div class="time"><b>1920–1960</b><span>Radio, cine, TV y enseñanza programada</span></div>
+   <div class="time"><b>1980–1990</b><span>Computadoras personales y software educativo</span></div>
+   <div class="time"><b>1990–2000</b><span>Internet, Web inicial y campus virtuales</span></div>
+   <div class="time"><b>2000–2010</b><span>Web social, blogs, wikis y redes</span></div>
+   <div class="time"><b>2010–2026</b><span>Móvil, nube, analítica, IA y debates Web 3.0</span></div>
+  </div>
+  <p class="webnote">Síntesis orientativa: las fechas indican hitos de expansión, no sustitución universal. Los medios impresos y audiovisuales coexisten con tecnologías digitales.</p>
+ </div>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><span class="num">3</span> Web 1.0, 2.0 y 3.0: comparación didáctica</h2>
+ <div class="table-wrap">
+  <table>
+   <thead><tr><th>Dimensión</th><th>Web 1.0</th><th>Web 2.0</th><th>Web 3.0*</th></tr></thead>
+   <tbody>
+    <tr><td>Rasgo dominante</td><td>Páginas mayormente estáticas; lectura y consulta.</td><td>Servicios participativos; publicación, intercambio y colaboración.</td><td>Etiqueta con varios usos: Web semántica (datos enlazados) y, en otro sentido, web descentralizada.</td></tr>
+    <tr><td>Rol del usuario</td><td>Principalmente lector/consumidor.</td><td>Participante y creador de contenidos (prosumidor).</td><td>Puede gestionar datos/identidad y usar servicios interoperables; depende del modelo.</td></tr>
+    <tr><td>Enfoque didáctico posible</td><td>Consulta guiada, lectura, recursos de referencia y estudio individual.</td><td>Aprendizaje colaborativo, construcción social del conocimiento y coevaluación.</td><td>Exploración de datos conectados, personalización y credenciales verificables, si existe diseño pedagógico pertinente.</td></tr>
+    <tr><td>Ejemplos educativos</td><td>Web institucional, repositorio de lecturas, páginas de curso.</td><td>Wiki de aula, blog reflexivo, foro, documento colaborativo.</td><td>Repositorio semántico, portafolio interoperable o credencial verificable (casos emergentes).</td></tr>
+    <tr><td>Reto clave</td><td>Interacción limitada y actualización centralizada.</td><td>Calidad de fuentes, privacidad, participación desigual y sobrecarga.</td><td>Estándares, gobernanza, usabilidad, privacidad y evidencia de valor educativo.</td></tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="webnote">*«Web 3.0» no tiene una definición única ni representa una etapa educativa homogénea. La Web semántica y la Web3 basada en descentralización no son sinónimos. La tabla presenta posibilidades, no resultados garantizados.</p>
+</section>
+
+<section class="section">
+ <h2 class="section-title"><span class="num">4</span> Tecnologías actuales: oportunidades y responsabilidades</h2>
+ <div class="grid3">
+  <article class="card tech">
+   <span class="symbol">✦</span><span class="label violet">IA educativa</span>
+   <h3>Inteligencia artificial</h3>
+   <p><strong>Usos:</strong> tutoría orientativa, generación de borradores, traducción, adaptación de materiales y apoyo a la retroalimentación.</p>
+   <p><strong>Ventajas:</strong> apoyo oportuno y opciones de personalización.</p>
+   <p><strong>Desafíos:</strong> errores y sesgos, privacidad, autoría, dependencia y brecha de acceso.</p>
+   <p><strong>Ejemplo:</strong> comparar una explicación generada por IA con fuentes fiables y corregirla con criterios docentes.</p>
+   <p><strong>Clave ética:</strong> supervisión humana, transparencia y protección de datos (Miao &amp; Holmes, 2023; UNESCO, 2021).</p>
+  </article>
+  <article class="card tech">
+   <span class="symbol">◎</span><span class="label green">Inclusión y DUA</span>
+   <h3>Aprendizaje inclusivo</h3>
+   <p><strong>Usos:</strong> subtítulos, lectores de pantalla, texto alternativo, formatos flexibles y recursos multimodales.</p>
+   <p><strong>Ventajas:</strong> reduce barreras de acceso, participación y expresión.</p>
+   <p><strong>Desafíos:</strong> conectividad, dispositivos, accesibilidad real, lengua y formación docente.</p>
+   <p><strong>Ejemplo:</strong> ofrecer un video subtitulado, transcripción y una actividad equivalente en audio o texto.</p>
+   <p><strong>Clave pedagógica:</strong> diseñar desde el inicio múltiples medios de compromiso, representación y acción/expresión (CAST, 2024).</p>
+  </article>
+  <article class="card tech">
+   <span class="symbol">⬡</span><span class="label amber">Ciudadanía digital</span>
+   <h3>Ética y gobernanza</h3>
+   <p><strong>Principios:</strong> privacidad, seguridad, equidad, explicabilidad, accesibilidad, derechos de autor y bienestar.</p>
+   <p><strong>Ventajas:</strong> confianza, autonomía y participación informada.</p>
+   <p><strong>Desafíos:</strong> vigilancia, desinformación, sesgos algorítmicos y uso comercial de datos.</p>
+   <p><strong>Ejemplo:</strong> acordar reglas de uso de IA, citar apoyos recibidos y no introducir datos personales en plataformas públicas.</p>
+   <p><strong>Clave institucional:</strong> evaluación de riesgos, políticas claras y formación crítica (UNESCO, 2021, 2023; OECD, 2023).</p>
+  </article>
+ </div>
+</section>
+
+<section class="section">
+ <div class="bottom">
+  <article class="conclusion">
+   <h3>✧ Idea de cierre</h3>
+   <p>La TE no equivale a digitalizar la clase. Su valor depende de la coherencia entre objetivos, estrategias, contexto, accesibilidad y evaluación. Una innovación responsable amplía las oportunidades de aprender sin desplazar el juicio profesional docente ni la agencia del estudiante.</p>
+  </article>
+  <article class="refs">
+   <h3>Referencias · APA 7 (2020–2026)</h3>
+   <ol>
+    <li>Bozkurt, A., Crompton, H., Farrow, R., Kukulska-Hulme, A., Dron, J., West, R., Palalas, A., Bower, M., Xiao, J., Tlili, A., Henriksen, D., Pazurek, A., Huijser, H., Chiu, T. K. F., Jandrić, P., Jordan, K., Curry, J., Kimmons, R., Cukurova, M., … Asino, T. I. (2026). Redefining educational technology: A critical collaborative inquiry. <i>Open Praxis, 18</i>(2), 192–211. <a href="https://doi.org/10.55982/openpraxis.18.2.1117">https://doi.org/10.55982/openpraxis.18.2.1117</a></li>
+    <li>CAST. (2024). <i>Universal design for learning guidelines version 3.0</i>. <a href="https://udlguidelines.cast.org/">https://udlguidelines.cast.org/</a></li>
+    <li>Heggart, K., Ritzhaupt, A. D., Prokes, C., &amp; Kimmons, R. (2025). Educational technology: Offering a contemporary definition. <i>The Journal of Applied Instructional Design, 14</i>(2). <a href="https://doi.org/10.59668/2222.21453">https://doi.org/10.59668/2222.21453</a></li>
+    <li>Miao, F., &amp; Holmes, W. (2023). <i>Guidance for generative AI in education and research</i>. UNESCO. <a href="https://doi.org/10.54675/EWZM9535">https://doi.org/10.54675/EWZM9535</a></li>
+    <li>OECD. (2023). <i>OECD digital education outlook 2023: Towards an effective digital education ecosystem</i>. OECD Publishing. <a href="https://doi.org/10.1787/c74f03de-en">https://doi.org/10.1787/c74f03de-en</a></li>
+    <li>UNESCO. (2021). <i>Recommendation on the ethics of artificial intelligence</i>. <a href="https://unesdoc.unesco.org/ark:/48223/pf0000381137">https://unesdoc.unesco.org/ark:/48223/pf0000381137</a></li>
+    <li>UNESCO. (2023). <i>Global education monitoring report 2023: Technology in education—A tool on whose terms?</i> <a href="https://doi.org/10.18356/9789210028660">https://doi.org/10.18356/9789210028660</a></li>
+   </ol>
+  </article>
+ </div>
+</section>
+<footer><span>Infografía académica · Tecnología Educativa</span><span>Formato vertical 2:3 · Fuentes enlazadas para verificación</span></footer>
+</main>
+</body>
+</html>
